@@ -1,0 +1,111 @@
+<html >
+    <head>
+        <title>carnet de voyage</title>
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jquerymobile/1.4.5/jquery.mobile.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquerymobile/1.4.5/jquery.mobile.min.js"></script>
+    </head>
+    <body >
+        <!-- page main -->
+        <div data-role="page" id="main">
+            <div data-role="header">
+                <h1>mes voyages</h1>
+            </div>
+            <div role="main" class="ui-content">
+                <ul data-role="listview" data-inset="true">
+                    <li>
+                        <a href="#ville">Les villes</a>
+                    </li>
+                    <li>
+                        <a href="#pays">Les pays</a>
+                    </li>
+                    <li>
+                        <a href="#jqm">Vu sur JQueryMobile</a>
+                    </li>
+                </ul>
+            </div>
+            <div data-role="footer">
+                <h4>septembre 2050</h4>
+            </div>
+        </div>
+        <!-- page ville -->	
+        <div data-role="page" id="ville">
+            <div data-role="header">
+                <a href="#main" data-role="button">Precedent</a>
+                <h1>Villes</h1>
+            </div>  
+            <div data-role="content">
+                A COMPLETER
+            </div>  
+        </div>
+        <!-- page pays -->	
+        <div data-role="page" id="pays">
+            <div data-role="header">
+                <a href="#main" data-role="button" data-icon="back"></a>
+                <h1>Pays</h1>
+            </div>  
+            <div data-role="content">
+                <div data-role="collapsible">
+                    <h3>France</h3>
+                    <div>
+                        <p>Paris la tour Eiffel</p>
+                        <p>Paris la place de la République</p>
+                    </div>
+                </div>
+                <div data-role="collapsible">
+                    <h3>Grece</h3>
+                    <div>
+                        <p>Athènes l'Acropole</p>
+                    </div>
+                </div>
+                A COMPLETER
+            </div>  
+        </div>
+
+        <!-- page jqm -->	
+        <div data-role="page" id="jqm">
+            <div data-role="header">
+                <a href="#main" data-role="button" data-icon="back"></a>
+                <h1>Vu sur JQueryMobile </h1>
+            </div>  
+            <div data-role="content">
+                <p>https://demos.jquerymobile.com/1.4.0/filterable/#ui-page-top&ui-state=dialog</p>
+                Il est possible de filtrer les donnees de la liste, tester en saisissant do...vous obtenez l'entree Animals Dogs
+                <form>
+                    <input data-type="search" id="searchForCollapsibleSetChildren">
+                </form>
+                <div data-role="collapsible-set" data-filter="true" data-children="> div, > div div ul li" data-inset="true" id="collapsiblesetForFilterChildren" data-input="#searchForCollapsibleSetChildren">
+                    <div data-role="collapsible" data-filtertext="Animals Cats Dogs Lizards snakes">
+                        <h3>Animals</h3>
+                        <ul data-role="listview" data-inset="false">
+                            <li data-filtertext="Animals Cats">Cats</li>
+                            <li data-filtertext="Animals Dogs">Dogs</li>
+                            <li data-filtertext="Animals Lizards">Lizards</li>
+                            <li data-filtertext="Animals Snakes">Snakes</li>
+                        </ul>
+                    </div>
+                    <div data-role="collapsible" data-filtertext="Cars Acura Audi BMW Cadillac">
+                        <h3>Cars</h3>
+                        <ul data-role="listview" data-inset="false">
+                            <li data-filtertext="Cars Acura">Acura</li>
+                            <li data-filtertext="Cars Audi">Audi</li>
+                            <li data-filtertext="Cars BMW">BMW</li>
+                            <li data-filtertext="Cars Cadillac">Cadillac</li>
+                        </ul>
+                    </div>
+                    <div data-role="collapsible" data-filtertext="Planets Earth Jupiter Mars Mercury">
+                        <h3>Planets</h3>
+                        <ul data-role="listview" data-inset="false">
+                            <li data-filtertext="Planets Acura">Earth</li>
+                            <li data-filtertext="Planets Jupiter">Jupiter</li>
+                            <li data-filtertext="Planets Mars">Mars</li>
+                            <li data-filtertext="Planets Mercury">Mercury</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>	
+        </div>
+
+
+    </body >
